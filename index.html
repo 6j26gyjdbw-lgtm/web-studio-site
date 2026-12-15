@@ -1,0 +1,208 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Web Studio — Creative Agency</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:Inter,Arial,sans-serif;background:#f7f6fb;color:#171522}
+a{text-decoration:none;color:inherit}
+nav{
+ display:flex;justify-content:space-between;align-items:center;
+ padding:25px 8%;background:#ffffffd9;
+ backdrop-filter:blur(15px);position:sticky;top:0;z-index:10;
+ border-bottom:1px solid #eee
+}
+.logo{font-size:23px;font-weight:900}
+.logo span{color:#7655ed}
+.links{display:flex;gap:30px;font-size:13px;color:#777}
+.links a:hover{color:#7655ed}
+.btn{
+ display:inline-block;padding:16px 27px;border-radius:9px;
+ background:#7655ed;color:white;font-weight:700;
+ font-size:13px;transition:.3s
+}
+.btn:hover{transform:translateY(-5px);box-shadow:0 12px 30px #7655ed40}
+.hero{
+ background:white;padding:125px 9% 100px;
+ position:relative;overflow:hidden;
+}
+.orb{
+ position:absolute;width:350px;height:350px;
+ border-radius:50%;background:#d9ccff;
+ filter:blur(90px);right:5%;top:70px;
+}
+.label{
+ display:inline-block;background:#f0ecff;color:#7655ed;
+ padding:10px 16px;border-radius:30px;
+ font-size:11px;font-weight:800;letter-spacing:2px
+}
+h1{
+ font-size:clamp(48px,8vw,94px);
+ line-height:1.05;letter-spacing:-6px;
+ margin-top:30px;max-width:850px;position:relative
+}
+h1 span{color:#7655ed}
+.hero p{color:#888;line-height:1.9;max-width:480px;margin-top:25px}
+.actions{display:flex;gap:15px;margin-top:35px;flex-wrap:wrap}
+.btn-outline{background:white;color:#171522;border:1px solid #ddd}
+section{padding:90px 9%}
+.section-label{color:#7655ed;font-size:12px;letter-spacing:3px;font-weight:800}
+h2{font-size:clamp(32px,5vw,55px);letter-spacing:-2px;margin:18px 0 35px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{
+ background:white;padding:35px;border-radius:17px;
+ box-shadow:0 8px 35px #17152208;
+ transition:.4s;border:1px solid #f0eef5
+}
+.card:hover{transform:translateY(-10px);box-shadow:0 15px 35px #7655ed18}
+.icon{
+ width:50px;height:50px;border-radius:13px;
+ background:#f0ecff;color:#7655ed;
+ display:grid;place-items:center;font-size:22px
+}
+.card h3{font-size:21px;margin:25px 0 12px}
+.card p{color:#888;font-size:13px;line-height:1.8}
+.price{font-size:25px;font-weight:900;margin-top:25px}
+.price small{font-size:11px;color:#999}
+.projects{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.project{
+ height:280px;padding:30px;border-radius:18px;
+ display:flex;flex-direction:column;justify-content:space-between;
+ background:linear-gradient(135deg,#e7dcff,#bda7ff);
+ transition:.3s
+}
+.project:nth-child(2){background:linear-gradient(135deg,#d5f2ec,#a1d8cc)}
+.project:nth-child(3){background:linear-gradient(135deg,#ffe7d5,#ffc7a0)}
+.project:nth-child(4){background:linear-gradient(135deg,#e4e6fa,#b9c0f3)}
+.project:hover{transform:scale(1.025)}
+.project .small{font-size:12px;font-weight:700;color:#6651b2}
+.project h3{font-size:30px}
+.about{
+ background:#171522;color:white;border-radius:20px;
+ padding:55px;display:flex;justify-content:space-between;
+ gap:30px;align-items:center
+}
+.about p{color:#aaa;max-width:550px;line-height:1.9}
+.about .big{font-size:65px;color:#a48bff;font-weight:900}
+.contact{text-align:center;background:white}
+.contact p{color:#888;margin-bottom:30px}
+footer{
+ padding:35px 9%;display:flex;justify-content:space-between;
+ color:#999;font-size:12px;gap:15px;flex-wrap:wrap
+}
+.reveal{opacity:0;transform:translateY(35px);transition:.8s}
+.reveal.show{opacity:1;transform:translateY(0)}
+@media(max-width:750px){
+ nav{padding:20px 6%}
+ .links{display:none}
+ h1{letter-spacing:-3px}
+ .hero{padding:95px 7%}
+ section{padding:65px 7%}
+ .grid,.projects{grid-template-columns:1fr}
+ .about{padding:30px;flex-direction:column;align-items:flex-start}
+ .about .big{font-size:45px}
+ footer{padding:30px 7%}
+}
+</style>
+</head>
+<body>
+<nav>
+ <div class="logo">WEB.<span>STUDIOUZ</span></div>
+ <div class="links">
+  <a href="#home">Bosh sahifa</a>
+  <a href="#services">Xizmatlar</a>
+  <a href="#portfolio">Portfolio</a>
+  <a href="#contact">Aloqa</a>
+ </div>
+ <a class="btn" href="#contact">Let's Talk ↗</a>
+</nav>
+
+<div class="hero" id="home">
+ <div class="orb"></div>
+ <span class="label">✦ CREATIVE WEB STUDIO</span>
+ <h1>Digital dunyoda<br><span>o‘z izingizni</span><br>qoldiring.</h1>
+ <p>Biznesingizni internetda rivojlantirish uchun kreativ dizayn va zamonaviy web saytlar yaratamiz.</p>
+ <div class="actions">
+  <a class="btn" href="#contact">Loyiha boshlash ↗</a>
+  <a class="btn btn-outline" href="#portfolio">Portfolio ko‘rish</a>
+ </div>
+</div>
+
+<section id="services" class="reveal">
+ <div class="section-label">01 — SERVICES</div>
+ <h2>Bizning xizmatlarimiz.</h2>
+ <div class="grid">
+  <div class="card">
+   <div class="icon">✦</div>
+   <h3>Landing Page</h3>
+   <p>Biznesingiz uchun zamonaviy va sotuvga yo‘naltirilgan sahifalar.</p>
+   <div class="price">250 000 <small>so‘mdan</small></div>
+  </div>
+  <div class="card">
+   <div class="icon">◈</div>
+   <h3>Business Website</h3>
+   <p>Kompaniya va brendlar uchun professional web saytlar.</p>
+   <div class="price">500 000 <small>so‘mdan</small></div>
+  </div>
+  <div class="card">
+   <div class="icon">▣</div>
+   <h3>Online Shop</h3>
+   <p>Mahsulot sotish uchun qulay va zamonaviy online do‘kon.</p>
+   <div class="price">800 000 <small>so‘mdan</small></div>
+  </div>
+ </div>
+</section>
+
+<section id="portfolio" class="reveal">
+ <div class="section-label">02 — SELECTED WORKS</div>
+ <h2>Tanlangan loyihalar.</h2>
+ <div class="projects">
+  <div class="project"><span class="small">01 / WEB DESIGN</span><h3>Creative Business</h3></div>
+  <div class="project"><span class="small">02 / E-COMMERCE</span><h3>Online Shopping</h3></div>
+  <div class="project"><span class="small">03 / LANDING</span><h3>Product Website</h3></div>
+  <div class="project"><span class="small">04 / BRANDING</span><h3>Brand Experience</h3></div>
+ </div>
+ <p style="font-size:12px;color:#999;margin-top:15px">* Bular dizayn namunalari, haqiqiy portfolio bilan almashtiring.</p>
+</section>
+
+<section id="about" class="reveal">
+ <div class="about">
+  <div>
+   <div class="section-label">03 — WHO WE ARE</div>
+   <h2>Oddiy sayt emas.<br>Yangi imkoniyat.</h2>
+   <p>WEB.STUDIOUZ — zamonaviy web dizayn va dasturlash xizmatlari studiyasi. Biz har bir loyihaga individual yondashamiz.</p>
+  </div>
+  <div class="big">W.</div>
+ </div>
+</section>
+
+<section class="contact reveal" id="contact">
+ <div class="section-label">04 — CONTACT</div>
+ <h2>Keling, birga ishlaymiz!</h2>
+ <p>O‘z biznesingiz uchun sayt kerakmi? Bizga yozing.</p>
+ <a class="btn" href="https://instagram.com/web.studiouz" target="_blank">Instagram orqali bog‘lanish ↗</a>
+</section>
+
+<footer>
+ <b>WEB.STUDIOUZ</b>
+ <span>© 2026 All rights reserved.</span>
+ <span>Made with creativity.</span>
+</footer>
+
+<script>
+const observer=new IntersectionObserver(entries=>{
+ entries.forEach(entry=>{
+  if(entry.isIntersecting){
+   entry.target.classList.add('show');
+  }
+ });
+},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+</script>
+</body>
+</html>
